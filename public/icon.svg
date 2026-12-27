@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#0F172A"/>
+  <rect x="84" y="112" width="344" height="288" rx="36" fill="#1E293B" stroke="#334155" stroke-width="8"/>
+  <rect x="128" y="160" width="256" height="84" rx="16" fill="#16A34A"/>
+  <path d="M168 202H344" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-opacity="0.25"/>
+  <text x="256" y="218" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="48" fill="#FFFFFF">₦ POS</text>
+  <rect x="128" y="276" width="72" height="36" rx="8" fill="#334155"/>
+  <rect x="220" y="276" width="72" height="36" rx="8" fill="#334155"/>
+  <rect x="312" y="276" width="72" height="84" rx="8" fill="#2563EB"/>
+  <rect x="128" y="324" width="72" height="36" rx="8" fill="#334155"/>
+  <rect x="220" y="324" width="72" height="36" rx="8" fill="#334155"/>
+</svg>
